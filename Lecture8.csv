@@ -1,0 +1,167 @@
+﻿Country,Continent,Reading,Listening,Speaking ,Writing
+Angola,Africa,14,15,19,17
+Benin,Africa,17,16,18,18
+Botswana,Africa,20,21,24,23
+Burkina Faso,Africa,15,15,17,17
+Burundi,Africa,15,16,19,18
+Cameroon,Africa,16,17,19,18
+Cape Verde,Africa,14,17,19,17
+Chad,Africa,18,19,21,19
+Congo,Africa,13,14,17,16
+Congo DPR,Africa,14,16,19,18
+Cote D'Ivoire,Africa,15,14,17,17
+Dijbouti,Africa,11,15,19,15
+Eritrea,Africa,17,19,21,20
+Ethiopia,Africa,17,19,20,18
+Gabon,Africa,15,17,19,18
+Gambia,Africa,15,16,20,18
+Ghana,Africa,19,20,21,21
+Guinea,Africa,13,14,18,16
+Kenya,Africa,19,20,22,22
+Liberia,Africa,14,19,20,18
+Madagascar,Africa,20,20,21,21
+Malawi,Africa,18,19,21,21
+Mali,Africa,14,15,18,17
+Mauritania,Africa,13,16,19,16
+Mauritius,Africa,24,24,23,25
+Mozambique,Africa,16,18,20,18
+Namibia,Africa,18,21,24,22
+Niger,Africa,17,17,19,18
+Nigeria,Africa,18,19,21,20
+Reunion,Africa,18,19,19,19
+Rwanda,Africa,16,17,20,19
+Senegal,Africa,14,15,18,17
+Sierra Leone,Africa,17,19,21,19
+Somalia,Africa,17,18,21,19
+South Africa,Africa,23,25,26,24
+Swaziland,Africa,17,20,22,23
+Tanzania,Africa,15,17,21,19
+Togo,Africa,16,15,18,17
+Tunisia,Africa,19,21,21,20
+Uganda,Africa,17,18,22,21
+Zambia,Africa,18,21,22,21
+Zimbabwe,Africa,20,22,24,23
+Argentina,Americas,23,23,22,22
+Aruba,Americas,19,23,23,21
+Bahamas,Americas,21,24,25,24
+Bolivia,Americas,20,21,21,21
+Brazil,Americas,22,23,22,21
+Canada,Americas,23,25,25,29
+Chile,Americas,20,21,20,18
+Colombia,Americas,20,21,21,20
+Costa Rica,Americas,23,24,23,22
+Cuba,Americas,20,20,20,19
+Dominican Rep,Americas,19,21,22,20
+Ecuador,Americas,20,21,22,21
+El Salvador,Americas,20,21,22,21
+Guadeloupe,Americas,18,20,21,19
+Guatemala,Americas,19,21,22,20
+Haiti,Americas,13,15,18,17
+Honduras,Americas,20,22,23,21
+Jamaica,Americas,19,22,23,22
+Martinique,Americas,20,19,19,19
+Mexico,Americas,21,23,22,21
+Netherlands Antilles,Americas,17,20,22,19
+Nicaragua,Americas,21,22,23,22
+Panama,Americas,20,21,22,21
+Paraguay,Americas,21,22,21,21
+Peru,Americas,21,21,21,21
+Puerto Rico,Americas,19,21,22,20
+Suriname,Americas,19,22,22,21
+Trinidad and Tobago,Americas,22,24,25,25
+US,Americas,21,23,23,22
+Uruguay,Americas,23,24,22,22
+Venezuela,Americas,20,21,22,20
+Afghanistan,Asia,15,17,21,19
+Azerbaijan,Asia,20,21,22,21
+Bangladesh,Asia,21,22,22,23
+Cambodia,Asia,16,17,19,19
+China,Asia,21,19,19,20
+HK,Asia,21,22,22,23
+India,Asia,23,24,24,24
+Indonesia,Asia,21,22,21,22
+Japan,Asia,18,18,17,18
+Kazakhstan,Asia,20,21,22,21
+DPRK,Asia,21,21,20,21
+ROK,Asia,22,21,20,21
+Kyrgyzstan,Asia,18,19,21,19
+Lao,Asia,11,14,18,16
+Macao,Asia,18,19,19,20
+Malaysia,Asia,22,23,22,24
+Mongolia,Asia,18,20,20,20
+Myanmar,Asia,19,20,20,21
+Nepal,Asia,19,20,21,21
+Pakistan,Asia,22,23,24,23
+Philippines,Asia,21,22,23,23
+Singapore,Asia,24,25,24,25
+Sri Lanka,Asia,20,22,22,22
+Taiwan,Asia,21,21,20,20
+Tajikistan,Asia,14,16,19,17
+Thailand,Asia,19,20,19,20
+Turkmenistan,Asia,18,20,21,19
+Uzbekistan ,Asia,18,20,22,20
+Vietnam,Asia,20,20,20,22
+Albania,Europe,18,21,22,21
+Andorra,Europe,21,23,22,21
+Armenia,Europe,18,19,21,20
+Austria,Europe,25,26,25,24
+Belarus,Europe,21,22,22,21
+Belgium,Europe,25,26,25,24
+Bosnia and Herzegovina,Europe,21,23,23,22
+Bulgaria,Europe,22,23,23,23
+Croatia,Europe,22,24,23,22
+Cyprus,Europe,20,22,22,22
+Czech Rep,Europe,22,23,22,21
+Denmark,Europe,23,25,26,23
+Estonia,Europe,23,25,24,23
+Finland,Europe,23,25,24,23
+France,Europe,22,23,22,21
+Georgia,Europe,20,22,22,21
+Germany,Europe,23,25,25,24
+Greece,Europe,23,24,23,23
+Hungary,Europe,23,24,23,23
+Iceland,Europe,22,25,24,23
+Ireland,Europe,25,26,26,25
+Italy,Europe,24,23,22,22
+Kosovo,Europe,18,20,22,21
+Latvia,Europe,20,23,23,22
+Lithuania,Europe,21,23,24,22
+Luxembourg,Europe,23,25,25,24
+Macedonia,Europe,20,22,23,22
+Moldova,Europe,20,21,22,21
+Monaco,Europe,21,21,22,21
+Montenegro,Europe,19,21,22,20
+Netherlands ,Europe,25,26,25,24
+Norway,Europe,21,25,25,22
+Poland,Europe,22,24,23,22
+Portugal,Europe,23,25,24,23
+Romania,Europe,22,24,23,22
+Russia,Europe,21,22,22,21
+Serbia,Europe,20,23,23,21
+Slovakia,Europe,22,23,23,22
+Slovenia,Europe,22,25,24,23
+Spain,Europe,23,23,22,22
+Sweden,Europe,21,24,25,22
+Switzerland,Europe,25,26,25,24
+Turkey,Europe,19,20,19,20
+Ukraine,Europe,20,22,22,21
+UK ,Europe,23,25,25,24
+Algeria,MidEast_NA,18,20,21,19
+Bahrain,MidEast_NA,19,22,24,22
+Egypt,MidEast_NA,20,22,22,22
+Iran,MidEast_NA,21,21,21,21
+Iraq,MidEast_NA,16,18,20,18
+Israel,MidEast_NA,22,25,24,21
+Jordan,MidEast_NA,19,21,21,20
+Kuwait,MidEast_NA,16,19,21,19
+Lebanon,MidEast_NA,21,22,23,23
+Libya,MidEast_NA,18,20,21,19
+Morocco,MidEast_NA,19,21,21,20
+Oman,MidEast_NA,19,21,22,21
+Palestine,MidEast_NA,17,19,21,20
+Qatar,MidEast_NA,18,21,22,21
+Saudi Arabia,MidEast_NA,15,18,20,17
+Sudan,MidEast_NA,18,20,22,19
+Syria,MidEast_NA,19,21,22,20
+UAE,MidEast_NA,19,21,23,21
+Yemen,MidEast_NA,16,18,20,18
