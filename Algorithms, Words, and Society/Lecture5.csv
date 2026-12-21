@@ -1,5 +1,5 @@
 ﻿Country,Continent,HDI,Happiness,GDP_pc,Life_exp,Pop,Regime,Democracy
-Afghanistan,ASIAP,LOW,3.632,601.252,60.5,2.878,Authoritarian,0
+Afghanistan,ASIAP,LOW,3.632,601.252,60.5,38.9,Authoritarian,0
 Algeria,AFR,HIGH,5.295,4669.224,75.6,43.851,Authoritarian,0
 Angola,AFR,MEDIUM,3.795,4114.539,52.4,32.866,Authoritarian,0
 Azerbaijan,ASIAP,HIGH,5.201,4575.776,72.7,10.139,Authoritarian,0
@@ -117,7 +117,7 @@ South Korea,ASIAP,V_HIGH,5.875,32774.537,82.3,51.269,Full,1
 Sweden,EUR,V_HIGH,7.314,58345.457,82.4,10.099,Full,1
 Switzerland,EUR,V_HIGH,7.487,86835.128,83.4,8.654,Full,1
 Taiwan ,ASIAP,V_HIGH,6.441,25977.238,77.9,23.816,Full,1
-United Kingdom,EUR,V_HIGH,6.814,44177.497,81.2,9.89,Full,1
+United Kingdom,EUR,V_HIGH,6.814,44177.497,81.2,67.9,Full,1
 Uruguay,AMER,V_HIGH,6.379,18074.859,77,3.473,Full,1
 Armenia,EUR,HIGH,4.321,4022.1,74.8,2.963,Hybrid,0
 Bangladesh,ASIAP,MEDIUM,4.5,1733.513,71.8,164.689,Hybrid,0
