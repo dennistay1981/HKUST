@@ -1,5 +1,5 @@
 ﻿Country,Continent_string,Continent,HDI_string,HDI,Happiness,GDP_pc,Life_exp,Pop,Regime
-Afghanistan,ASIAP,2,LOW,0,3.632,601.252,60.5,2.878,Authoritarian
+Afghanistan,ASIAP,2,LOW,0,3.632,601.252,60.5,38.9,Authoritarian
 Albania,AFR,0,HIGH,2,4.586,5319.279,77.8,43.851,Flawed
 Algeria,AFR,0,HIGH,2,5.295,4669.224,75.6,43.851,Authoritarian
 Angola,AFR,0,MEDIUM,1,3.795,4114.539,52.4,32.866,Authoritarian
@@ -142,7 +142,7 @@ Turkmenistan,ASIAP,2,HIGH,2,5.636,7340.72,66.3,6.031,Authoritarian
 Uganda,AFR,0,LOW,0,4.161,711.338,62.3,45.741,Hybrid
 Ukraine,EUR,3,HIGH,2,4.103,2820.606,71.3,43.733,Hybrid
 United Arab Emirates,ME,4,V_HIGH,3,6.774,39483.545,77.1,9.9,Authoritarian
-United Kingdom,EUR,3,V_HIGH,3,6.814,44177.497,81.2,9.89,Full
+United Kingdom,EUR,3,V_HIGH,3,6.814,44177.497,81.2,67.9,Full
 United States,AMER,1,V_HIGH,3,6.886,62152.073,79.3,331.002,Flawed
 Uruguay,AMER,1,V_HIGH,3,6.379,18074.859,77,3.473,Full
 Uzbekistan,ASIAP,2,HIGH,2,6.096,1238.215,69.4,33.469,Authoritarian
